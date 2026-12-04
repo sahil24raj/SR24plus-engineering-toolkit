@@ -73,6 +73,10 @@ Traditional AI coding assistants often produce generic templates ("AI slop")—u
 
 ## 1. Master Command Center
 
+<p align="center">
+  <img src="./assets/sr24plus-master-commands.jpg" alt="SR24Plus Master Command Center Banner" width="100%" />
+</p>
+
 The toolkit provides **14 Primary Workflow Commands**, each backed by an executable runbook in `00-MASTER-CONTROLLER/workflows/`:
 
 | No. | Master Command | Category | What It Does | Skills / Upstream Repositories | Target Runbook |
@@ -132,6 +136,10 @@ When you trigger any master command or natural-language request, the toolkit exe
 ---
 
 ## 3. Core Intelligence Layer
+
+<p align="center">
+  <img src="./assets/sr24plus-core-intelligence.jpg" alt="SR24Plus Core Intelligence Layer Banner" width="100%" />
+</p>
 
 The **Core Intelligence Layer** acts as the operational brain of SR24Plus, uniting all 479 canonical skills into an autonomous closed-loop quality system:
 
@@ -249,6 +257,10 @@ Powers high-performance, deterministic game engineering across **Browser 2D/3D C
 
 ## 5. Master Production Profiles
 
+<p align="center">
+  <img src="./assets/sr24plus-production-profiles.jpg" alt="SR24Plus Master Production Profiles Banner" width="100%" />
+</p>
+
 For enterprise implementations, the toolkit includes pre-configured production blueprints combining multi-phase squads:
 
 ### Profile 1: Full-Stack SaaS Platforms (`FULLSTACK-SAAS-PROFILE.md`)
@@ -291,6 +303,10 @@ Inside Google Antigravity, Cursor, Claude, or any modern agent environment, issu
 
 ## 7. Supported Technology Ecosystem
 
+<p align="center">
+  <img src="./assets/sr24plus-tech-ecosystem.jpg" alt="SR24Plus Supported Technology Ecosystem Banner" width="100%" />
+</p>
+
 | Domain | Supported Technologies & Official Repositories | Core Architectural Role |
 |---|---|---|
 | **Web Development** | [Next.js](https://github.com/vercel/next.js), [React](https://github.com/facebook/react), [TypeScript](https://github.com/microsoft/TypeScript), [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) | App Router, Server Actions, strict type checking, and mathematical 4px/8px styling tokens. |
@@ -311,6 +327,10 @@ Detailed ecosystem manual: [`docs/SR24PLUS-TECH-STACK.md`](./docs/SR24PLUS-TECH-
 ---
 
 ## 8. Source Attribution & Provenance
+
+<p align="center">
+  <img src="./assets/sr24plus-source-attribution.jpg" alt="SR24Plus Source Attribution & Provenance Banner" width="100%" />
+</p>
 
 The **SR24Plus Engineering Toolkit** strictly adheres to open-source licensing standards and transparent author attribution. Every upstream open-source project contributing skills, agents, workflows, or architectures is documented and directly accessible:
 
@@ -386,6 +406,10 @@ Complete registries:
 ---
 
 ## 9. Quality Verification & Automated Test Suite
+
+<p align="center">
+  <img src="./assets/sr24plus-quality-verification.jpg" alt="SR24Plus Quality Verification & Automated Test Suite Banner" width="100%" />
+</p>
 
 The Core Intelligence Layer, documentation integrity, and upstream repository hyperlinks are validated by three automated test suites:
 
